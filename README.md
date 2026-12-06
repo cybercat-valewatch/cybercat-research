@@ -1,4 +1,4 @@
-# 😸Cybercat Research （施工中）
+# 😸Cybercat Research （部分施工中）
 
 赛博猫咪望衡者 / Cybercat Valewatch
 
@@ -24,7 +24,7 @@ An Open Collaborative Research Project. Value can be understood as a dissipative
 
 *灵感坍来自11月1日的下午……*
 
-[https://github.com/cybercat-valewatch/lit-wangheng-chenxu](https://github.com/cybercat-valewatch/value-as-dissipative-structure)
+[https://github.com/cybercat-valewatch/value-as-dissipative-structure](https://github.com/cybercat-valewatch/value-as-dissipative-structure)
 
 ---
 
